@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <title>TP Entregable</title>
+ <link rel='stylesheet' href='https://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css'>
+ <script src='https://code.jquery.com/jquery-1.12.4.js'></script>
+ <script src='https://code.jquery.com/ui/1.12.1/jquery-ui.js'></script>
+ <script src="script.js"></script>
+ <link rel="stylesheet" href="style.css">
+
+ 
+</head>
+
+<body>
+ <table style='border: 1px solid'>
+ <thead>
+ <tr>
+<th style='text-align: left'>ID</th>
+ <th style='text-align: left'>TITLE</th>
+ <th style='text-align: left'>STOREGE</th>
+<th colspan='2'></th>
+ </tr>
+   </thead>
+ <tbody>
+ </tbody>
+ <tfoot>
+ <tr>
+ <td></td>
+ <td><input id='title' /></td>
+ <td><input id='userId' /></td>
+ <td colspan='2' style='text-align: center'><button onclick='saveObject()'>ADD</button></td>
+ </tr>
+ </tfoot>
+ </table>
+
+ <div id='popUp' style="overflow-x: hidden">
+ <table>
+ <tr>
+ <td><label for='id2' style='font-weight: bold'>ID</label></td>
+ <td><input name='id2' style='text-align: right' readonly /></td>
+ </tr>
+ <tr>
+ <td><label for='title2' style='font-weight: bold'>TITLE</label></td>
+ <td><input name='title2' style='text-align: right' /></td>
+ </tr>
+ <tr>
+ <td><label for='userId2' style='font-weight: bold'>STOREGE</label></td>
+ <td><input name='userId2' style='text-align: right' /></td>
+ </tr>
+ <tr>
+<td colspan='2' style='text-align: center'><button onclick='updateObject()'>UPDATE</button></td>
+ </tr>
+ </table>
+ </div>
+</body>
